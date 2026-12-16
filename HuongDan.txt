@@ -1,0 +1,9 @@
+HUONG DAN CHAY PHAN MEM QUAN LY THU VIEN
+
+1. Cai Java JDKJRE tu ban 17 tro len (adoptium.net).
+2. Cai SQL Server (ban Express mien phi) va SSMS.
+3. Bat TCPIP (SQL Server Configuration Manager) va che do
+   SQL Server and Windows Authentication, dat mat khau cho tai khoan sa.
+4. Mo SSMS, mo file QLTV.sql, bam Execute de tao co so du lieu.
+5. Copy config.properties.example thanh config.properties, sua password cho dung.
+6. Double-click QLTV.jar de chay.
